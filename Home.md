@@ -20,14 +20,41 @@ It is:
 * 1300+ lines
 * Open-source
 
-#Most features
+# Most features
 
-###Rickroll typer
+### Rickroll typer
 
 Like geek typer, but with the lyrics of "Never gonna give you up"
 
+### Themes
+
+Customize the page with your favorite theme! Includes 7 themes.
+
+### About
+
+Read about the website.
+
+### Mandelbrot
+
+(NOTE: Mobile devices or old PCs might not be able to handle this, as you need more computing power for it and it might crash.)
+Explore the mandelbrot set by dragging and using the scroll wheel or the buttons to zoom. The mandelbrot set is an infinite fractal that is easy to generate, yet not easy (at least for your computer) to render.
+
+# The main game system
+
+This system contains slots, battle, inventory, and save/load.
+
+### Slots
+
+This is the base of the game system. In slots, you can press spin to either gain money/gems or lose some. Money and gems are two different currencies, but right below the slots there is a shop. 
+
+In that shop you can:
+* Exchange the two currencies
+* Rickroll
+* Buy characters
+
+When buying characters, you have 5 options: Common, Uncommon, Rare, Epic, Super rare. If you click on one and have the required gems for it, you can get a character.
 
 
 
 
-TO BE CONTINUED.....
+TO BE CONTINUED...... (yet again)
